@@ -308,17 +308,6 @@ dark: { title: 'white', linkHover: '#d50502' }
 ];
 
 const scripts = [
-{
-title: "All My Balls, All At Once",
-subheading: "Short Film",
-logline: "Ten years after a violent pact, a sociopathic hitman hunts the necrophilic psychopath who murdered his sister, forming a reluctant bond with the killer's only surviving victim, whose search for her missing brother binds their decade-long operatic vengeance.",
-genres: "Surreal, Sci-Fi, Dramedy",
-status: "",
-opener: "https://drive.google.com/file/d/1rRO62WtUaK8mT1IBpDtALm4_nCAQnjcs/view?usp=sharing",
-colors: {
-light: {title: '#4f679b', linkHover: '#4f679b'}, 
-dark: {title: '#b83423', linkHover: '#b83423' }
-}},
 {  
 title: "Wolves",
 subheading: "",
@@ -341,6 +330,18 @@ opener: "#",
 colors: {
 light: { title: '#008B74', linkHover: '#008B74' },
 dark: { title: '#008B74', linkHover: '#008B74' }
+}
+},
+{
+title: "All My Balls, All At Once",
+subheading: "Short Film",
+logline: "After a disastrous manscaping mishap sends an anxious screenwriter tumbling into his dark basement, he meets his bitter multiversal doppelgänger, who claims his need for love is a congenital curse, pushing him towards a choice that could trap him in the same lonely life he’s been trying to escape.",
+genres: "Surreal, Sci-Fi, Dramedy",
+status: "",
+opener: "https://drive.google.com/file/d/1rRO62WtUaK8mT1IBpDtALm4_nCAQnjcs/view?usp=sharing",
+colors: {
+light: {title: '#4f679b', linkHover: '#4f679b'}, 
+dark: {title: '#b83423', linkHover: '#b83423' }
 }
 },
 {
@@ -461,7 +462,7 @@ const colors = isDark ? s.colors.dark : s.colors.light;
 document.documentElement.style.setProperty('--script-title-color', colors.title);
 document.documentElement.style.setProperty('--script-link-hover', colors.linkHover);
   
-if (scriptIndex === 7) {
+if (scriptIndex === 8) {
   if (isDark) {
     document.documentElement.style.setProperty('--header-color', '#390099');
     document.documentElement.style.setProperty('--nav-color', '#390099');
@@ -535,7 +536,7 @@ setTimeout(() => {
   
   let html = '';
   
-  if (scriptIndex === 7) {
+  if (scriptIndex === 8) {
     const isDark = document.body.classList.contains('dark');
     if (isDark) {
       html = `<h2 style="background: linear-gradient(90deg, #390099, #da0000); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">${escapeHtml(s.title)}</h2>`;
@@ -609,7 +610,7 @@ if(filmsSection.style.display === 'block') {
   updateFilmColors();
 } else if(scriptsSection.style.display === 'block') {
   updateScriptColors();
-  if (scriptIndex === 7) {
+  if (scriptIndex === 8) {
     renderScript();
   }
 }
